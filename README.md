@@ -10,6 +10,14 @@ Configuracao simples e objetiva para usar tmux no dia a dia.
 - Troca o prefixo padrao para `Ctrl+a`.
 - Adiciona atalho para recarregar a configuracao (`Prefix + r`).
 
+## Fazer backup da configuração atual (Recomendado)
+
+Antes de instalar, é recomendável fazer um backup da sua configuração atual do tmux, caso ela exista:
+
+```bash
+[ -f ~/.tmux.conf ] && cp ~/.tmux.conf ~/.tmux.conf.bak
+```
+
 ## Instalar e configurar em um unico comando
 
 Execute o comando abaixo para:
